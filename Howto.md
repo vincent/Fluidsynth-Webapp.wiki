@@ -12,7 +12,7 @@ Le plus simple c'est de monter de `stfp://pi@rlpk25/home/pi/SF2` en local, ou d'
 
 ## Fluidweb
 
-Pour controller fluidsynth, on peut utiliser `telnet localhost 9800` et rentrer des commandes (ex: fonts, channel, load "../font.sf2")
+Pour controller fluidsynth, on peut utiliser `telnet localhost 9800` et rentrer des commandes (ex: `fonts`, `channels`, `load "/path/to/font.sf2"`)
 
 Pour que ce soit un peu plus simple, il existe des frontaux HTML. J'ai repris le code de https://github.com/lucidbeaming/Fluidsynth-Webapp mais je n'ai jamais réussi à faire fonctionner le switch d'instrument :/ J'ai laissé le code original dans `/home/pi/fluidweb`
 
